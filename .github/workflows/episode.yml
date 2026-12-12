@@ -1,0 +1,61 @@
+name: publish-episode
+on:
+  repository_dispatch:
+    types: [new-episode]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Episode slug, e.g. fn-2026-12-14"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: publish-episode
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SLUG: ${{ github.event.client_payload.slug || inputs.slug }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check slug
+        run: echo "$SLUG" | grep -Eq '^fn-[0-9]{4}-[0-9]{2}-[0-9]{2}(-[a-z0-9]+)?$'
+      - name: Tools
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 -c "import PIL" 2>/dev/null || pip install --quiet pillow
+      - name: Download audio
+        run: |
+          mkdir -p work
+          gh release download "$SLUG" -p "$SLUG.mp3" -D work
+          test $(stat -c%s "work/$SLUG.mp3") -gt 500000
+      - name: Render video (static cover + audio)
+        run: |
+          python3 scripts/frame.py "$SLUG" work/frame.png
+          ffmpeg -loglevel error -y -loop 1 -framerate 2 -i work/frame.png -i "work/$SLUG.mp3" -c:v libx264 -tune stillimage -preset veryfast -crf 28 -pix_fmt yuv420p -r 2 -g 120 -c:a aac -b:a 160k -ar 44100 -shortest -movflags +faststart "work/$SLUG.mp4"
+          ls -la work
+      - name: Finalize episode metadata
+        run: |
+          python3 scripts/finalize.py "$SLUG" "work/$SLUG.mp3" "work/$SLUG.mp4"
+          python3 scripts/frame.py "$SLUG" work/frame.png
+      - name: Upload video to release
+        run: gh release upload "$SLUG" "work/$SLUG.mp4" "work/frame.png#thumbnail" --clobber
+      - name: Build feed and page
+        run: python3 scripts/build_feed.py
+      - name: Commit
+        run: |
+          git config user.name "freight-navigator-bot"
+          git config user.email "dkh@mail.grokbot.com"
+          git add episodes feed.xml index.html
+          git commit -m "Publish $SLUG" || echo "nothing to commit"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Notify n8n
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          CALLBACK_URL: ${{ secrets.N8N_CALLBACK_URL }}
+          CALLBACK_KEY: ${{ secrets.N8N_CALLBACK_KEY }}
+        run: python3 scripts/notify.py

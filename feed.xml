@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Freight Navigator Podcast</title>
+    <link>https://thefreightnavigator.com</link>
+    <atom:link href="https://podcast.thefreightnavigator.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>© 2026 Freight Navigator</copyright>
+    <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
+    <lastBuildDate>Sat, 12 Dec 2026 18:57:27 +0000</lastBuildDate>
+    <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
+    <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    <itunes:author>DJ Horn, Freight Navigator</itunes:author>
+    <itunes:summary>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</itunes:summary>
+    <itunes:owner><itunes:name>DJ Horn</itunes:name><itunes:email>dkh@mail.grokbot.com</itunes:email></itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
+    <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
+    <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
+    <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+
+  </channel>
+</rss>
