@@ -1,4 +1,5 @@
 name: publish-episode
+# Started by n8n (repository_dispatch from the n8n workflow, or workflow_dispatch). Reports back to n8n at the end.
 on:
   repository_dispatch:
     types: [new-episode]
@@ -7,6 +8,10 @@ on:
       slug:
         description: "Episode slug, e.g. fn-2026-12-14"
         required: true
+      dry_run:
+        description: "Dry run: render only, publish nothing"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -18,6 +23,8 @@ jobs:
     timeout-minutes: 30
     env:
       SLUG: ${{ github.event.client_payload.slug || inputs.slug }}
+      DRY_RUN: ${{ github.event.client_payload.dry_run || inputs.dry_run || 'false' }}
+      EPISODE_JSON: ${{ toJson(github.event.client_payload.episode) }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -27,6 +34,8 @@ jobs:
         run: |
           which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           python3 -c "import PIL" 2>/dev/null || pip install --quiet pillow
+      - name: Episode record from n8n
+        run: python3 scripts/prepare_episode.py
       - name: Download audio
         run: |
           mkdir -p work
@@ -42,17 +51,23 @@ jobs:
           python3 scripts/finalize.py "$SLUG" "work/$SLUG.mp3" "work/$SLUG.mp4"
           python3 scripts/frame.py "$SLUG" work/frame.png
       - name: Upload video to release
+        if: env.DRY_RUN != 'true'
         run: gh release upload "$SLUG" "work/$SLUG.mp4" "work/frame.png#thumbnail" --clobber
       - name: Build feed and page
+        if: env.DRY_RUN != 'true'
         run: python3 scripts/build_feed.py
       - name: Commit
+        if: env.DRY_RUN != 'true'
         run: |
           git config user.name "freight-navigator-bot"
           git config user.email "dkh@mail.grokbot.com"
           git add episodes feed.xml index.html
           git commit -m "Publish $SLUG" || echo "nothing to commit"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
-      - name: Notify n8n
+      - name: Dry run cleanup (remove the test release and tag)
+        if: always() && env.DRY_RUN == 'true'
+        run: gh release delete "$SLUG" --cleanup-tag -y || true
+      - name: Report back to n8n
         if: always()
         env:
           JOB_STATUS: ${{ job.status }}

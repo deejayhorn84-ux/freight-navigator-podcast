@@ -3,7 +3,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import load, BASE
 slug = os.environ.get("SLUG", ""); status = os.environ.get("JOB_STATUS", "unknown")
 url = os.environ.get("CALLBACK_URL", ""); key = os.environ.get("CALLBACK_KEY", "")
-payload = {"slug": slug, "status": status, "feed_url": BASE + "/feed.xml", "show_url": BASE + "/",
+payload = {"slug": slug, "status": status, "dry_run": os.environ.get("DRY_RUN", "false") == "true", "feed_url": BASE + "/feed.xml", "show_url": BASE + "/",
            "run_url": "%s/%s/actions/runs/%s" % (os.environ.get("GITHUB_SERVER_URL", ""), os.environ.get("GITHUB_REPOSITORY", ""), os.environ.get("GITHUB_RUN_ID", ""))}
 try:
     ep = load(slug)
