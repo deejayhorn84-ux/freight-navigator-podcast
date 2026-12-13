@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>© 2026 Freight Navigator</copyright>
     <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 19:02:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:00:09 +0000</lastBuildDate>
     <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
     <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
     <itunes:author>DJ Horn, Freight Navigator</itunes:author>
@@ -19,6 +19,22 @@
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
     <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+    <item>
+      <title>Week Ahead Sunday: Warehousing and Capacity Pressures Ahead</title>
+      <link>https://podcast.thefreightnavigator.com/#fn-2026-12-13</link>
+      <guid isPermaLink="false">fn-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:09 +0000</pubDate>
+      <description><![CDATA[<p>We break down three fresh FreightWaves reports: soaring warehousing prices, a post-Thanksgiving volume jump, and rising spot rates despite cheaper diesel. Then we flag upcoming holiday closures and give a quick weekly planning checklist for brokers and carriers.</p><p><strong>In this episode:</strong> Week Ahead Sunday.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks">Warehousing prices hit COVID-era highs as capacity shrinks</a> (FreightWaves, 2026-12-13)</li><li><a href="https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here">Shippers Are Screaming: Freight Capacity Crunch is Here</a> (FreightWaves, 2026-12-10)</li><li><a href="https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up">December Freight Peak Is Here &amp; Rates Are Moving Up!</a> (FreightWaves, 2026-12-10)</li></ul><p>Free carrier checks and freight quotes: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></description>
+      <content:encoded><![CDATA[<p>We break down three fresh FreightWaves reports: soaring warehousing prices, a post-Thanksgiving volume jump, and rising spot rates despite cheaper diesel. Then we flag upcoming holiday closures and give a quick weekly planning checklist for brokers and carriers.</p><p><strong>In this episode:</strong> Week Ahead Sunday.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks">Warehousing prices hit COVID-era highs as capacity shrinks</a> (FreightWaves, 2026-12-13)</li><li><a href="https://www.freightwaves.com/news/shippers-are-screaming-freight-capacity-crunch-is-here">Shippers Are Screaming: Freight Capacity Crunch is Here</a> (FreightWaves, 2026-12-10)</li><li><a href="https://www.freightwaves.com/news/december-freight-peak-is-here-rates-are-moving-up">December Freight Peak Is Here &amp; Rates Are Moving Up!</a> (FreightWaves, 2026-12-10)</li></ul><p>Free carrier checks and freight quotes: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></content:encoded>
+      <enclosure url="https://podcast.thefreightnavigator.com/audio/fn-2026-12-13.mp3" length="1726432" type="audio/mpeg"/>
+      <itunes:title>Week Ahead Sunday: Warehousing and Capacity Pressures Ahead</itunes:title>
+      <itunes:summary>We break down three fresh FreightWaves reports: soaring warehousing prices, a post-Thanksgiving volume jump, and rising spot rates despite cheaper diesel. Then we flag upcoming holiday closures and give a quick weekly planning checklist for brokers and carriers.</itunes:summary>
+      <itunes:duration>0:04:48</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    </item>
     <item>
       <title>Reefer Record, Rail Surge, Port Deal and TL Outlook</title>
       <link>https://podcast.thefreightnavigator.com/#fn-2026-12-12</link>
