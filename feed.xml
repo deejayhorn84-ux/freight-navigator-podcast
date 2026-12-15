@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>© 2026 Freight Navigator</copyright>
     <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:09 +0000</lastBuildDate>
     <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
     <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
     <itunes:author>DJ Horn, Freight Navigator</itunes:author>
@@ -19,6 +19,22 @@
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
     <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+    <item>
+      <title>Carrier Check Tuesday: Smart Insurance Checks for Carriers</title>
+      <link>https://podcast.thefreightnavigator.com/#fn-2026-12-15</link>
+      <guid isPermaLink="false">fn-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:09 +0000</pubDate>
+      <description><![CDATA[<p>We break down why proper insurance verification matters and walk through three concrete steps to vet carrier coverage, from reading certificates to confirming limits and cancellation notices. Plus a quick market glance and a reminder to use Freight Navigator’s free carrier check tools.</p><p><strong>In this episode:</strong> Carrier Check Tuesday: Checking insurance the right way: certificate holder, coverage limits, cancellation notices and a direct check with the agent.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.freightwaves.com/news/spot-rates-near-record-high-3-80-could-break-this-weekend">Spot Rates Near Record High: $3.80 Could Break This Weekend</a> (FreightWaves, 2026-12-14)</li><li><a href="https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738">ILWU Local 26 ratifies new LA-LB labor contract with PMA</a> (JOC, 2026-12-11)</li></ul><p>Free carrier checks and freight quotes: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></description>
+      <content:encoded><![CDATA[<p>We break down why proper insurance verification matters and walk through three concrete steps to vet carrier coverage, from reading certificates to confirming limits and cancellation notices. Plus a quick market glance and a reminder to use Freight Navigator’s free carrier check tools.</p><p><strong>In this episode:</strong> Carrier Check Tuesday: Checking insurance the right way: certificate holder, coverage limits, cancellation notices and a direct check with the agent.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.freightwaves.com/news/spot-rates-near-record-high-3-80-could-break-this-weekend">Spot Rates Near Record High: $3.80 Could Break This Weekend</a> (FreightWaves, 2026-12-14)</li><li><a href="https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738">ILWU Local 26 ratifies new LA-LB labor contract with PMA</a> (JOC, 2026-12-11)</li></ul><p>Free carrier checks and freight quotes: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></content:encoded>
+      <enclosure url="https://podcast.thefreightnavigator.com/audio/fn-2026-12-15.mp3" length="1342275" type="audio/mpeg"/>
+      <itunes:title>Carrier Check Tuesday: Smart Insurance Checks for Carriers</itunes:title>
+      <itunes:summary>We break down why proper insurance verification matters and walk through three concrete steps to vet carrier coverage, from reading certificates to confirming limits and cancellation notices. Plus a quick market glance and a reminder to use Freight Navigator’s free carrier check tools.</itunes:summary>
+      <itunes:duration>0:03:44</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    </item>
     <item>
       <title>Market Monday: Reefer Rates Surge and Diesel Shifts</title>
       <link>https://podcast.thefreightnavigator.com/#fn-2026-12-14</link>
