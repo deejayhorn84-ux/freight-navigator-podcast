@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>© 2026 Freight Navigator</copyright>
     <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:10 +0000</lastBuildDate>
     <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
     <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
     <itunes:author>DJ Horn, Freight Navigator</itunes:author>
@@ -19,6 +19,22 @@
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
     <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+    <item>
+      <title>Deep Dive Thursday: Verifying Driver Credentials to Stop CDL Fraud</title>
+      <link>https://podcast.thefreightnavigator.com/#fn-2026-12-17</link>
+      <guid isPermaLink="false">fn-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:10 +0000</pubDate>
+      <description><![CDATA[<p>We break down the latest Freight Navigator newsletter on preventing CDL fraud, explore the two most actionable steps, and put them in context with recent rail-delay news and Samsara’s driver competition launch. Three quick takeaways wrap up the episode.</p><p><strong>In this episode:</strong> Deep Dive Thursday, from the Freight Navigator newsletter.</p><p><strong>Sources</strong></p><ul><li><a href="https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786">West Coast operational woes make their way to Chicago market</a> (JOC, 2026-12-14)</li><li><a href="https://www.freightwaves.com/news/samsara-expands-driver-competition-to-mexico-canada-the-u-k-in-2027">Samsara expands driver competition to Mexico, Canada, the U.K. in 2027</a> (FreightWaves, 2026-12-16)</li></ul><p><strong>From the Freight Navigator newsletter</strong></p><ul><li><a href="https://thefreightnavigator.com/blog/how-to-verify-driver-credentials-to-prevent-cdl-2026-12-16">How to Verify Driver Credentials to Prevent CDL Fraud</a></li></ul><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></description>
+      <content:encoded><![CDATA[<p>We break down the latest Freight Navigator newsletter on preventing CDL fraud, explore the two most actionable steps, and put them in context with recent rail-delay news and Samsara’s driver competition launch. Three quick takeaways wrap up the episode.</p><p><strong>In this episode:</strong> Deep Dive Thursday, from the Freight Navigator newsletter.</p><p><strong>Sources</strong></p><ul><li><a href="https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786">West Coast operational woes make their way to Chicago market</a> (JOC, 2026-12-14)</li><li><a href="https://www.freightwaves.com/news/samsara-expands-driver-competition-to-mexico-canada-the-u-k-in-2027">Samsara expands driver competition to Mexico, Canada, the U.K. in 2027</a> (FreightWaves, 2026-12-16)</li></ul><p><strong>From the Freight Navigator newsletter</strong></p><ul><li><a href="https://thefreightnavigator.com/blog/how-to-verify-driver-credentials-to-prevent-cdl-2026-12-16">How to Verify Driver Credentials to Prevent CDL Fraud</a></li></ul><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></content:encoded>
+      <enclosure url="https://podcast.thefreightnavigator.com/audio/fn-2026-12-17.mp3" length="1775489" type="audio/mpeg"/>
+      <itunes:title>Deep Dive Thursday: Verifying Driver Credentials to Stop CDL Fraud</itunes:title>
+      <itunes:summary>We break down the latest Freight Navigator newsletter on preventing CDL fraud, explore the two most actionable steps, and put them in context with recent rail-delay news and Samsara’s driver competition launch. Three quick takeaways wrap up the episode.</itunes:summary>
+      <itunes:duration>0:04:56</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    </item>
     <item>
       <title>Carrier Check Tuesday: Smart Insurance Checks for Carriers</title>
       <link>https://podcast.thefreightnavigator.com/#fn-2026-12-15</link>
