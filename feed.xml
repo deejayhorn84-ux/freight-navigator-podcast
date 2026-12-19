@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>© 2026 Freight Navigator</copyright>
     <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:08 +0000</lastBuildDate>
     <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
     <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
     <itunes:author>DJ Horn, Freight Navigator</itunes:author>
@@ -19,6 +19,22 @@
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
     <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+    <item>
+      <title>Freight 101 Saturday: What a Freight Broker Actually Does</title>
+      <link>https://podcast.thefreightnavigator.com/#fn-2026-12-19</link>
+      <guid isPermaLink="false">fn-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:08 +0000</pubDate>
+      <description><![CDATA[<p>We break down the role of a freight broker, compare it to carriers, shippers and dispatchers, and walk through the steps of moving a load. Listeners get key terms, common pitfalls and a simple example to cement the concepts.</p><p><strong>In this episode:</strong> Freight 101 Saturday: What a freight broker does, and how that differs from a carrier, a shipper and a dispatcher.</p><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></description>
+      <content:encoded><![CDATA[<p>We break down the role of a freight broker, compare it to carriers, shippers and dispatchers, and walk through the steps of moving a load. Listeners get key terms, common pitfalls and a simple example to cement the concepts.</p><p><strong>In this episode:</strong> Freight 101 Saturday: What a freight broker does, and how that differs from a carrier, a shipper and a dispatcher.</p><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></content:encoded>
+      <enclosure url="https://podcast.thefreightnavigator.com/audio/fn-2026-12-19.mp3" length="1899310" type="audio/mpeg"/>
+      <itunes:title>Freight 101 Saturday: What a Freight Broker Actually Does</itunes:title>
+      <itunes:summary>We break down the role of a freight broker, compare it to carriers, shippers and dispatchers, and walk through the steps of moving a load. Listeners get key terms, common pitfalls and a simple example to cement the concepts.</itunes:summary>
+      <itunes:duration>0:05:17</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    </item>
     <item>
       <title>Freight Week in Review Friday: Freight Week Review Highlights</title>
       <link>https://podcast.thefreightnavigator.com/#fn-2026-12-18</link>
