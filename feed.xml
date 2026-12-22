@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>© 2026 Freight Navigator</copyright>
     <description>A weekly briefing for freight brokers, small carriers and dispatchers from Freight Navigator (thefreightnavigator.com): this week&#x27;s freight market news with sources, a recap of the Freight Navigator newsletter, and practical desk tips on carrier vetting, rates and dispatch. Episodes are written and voiced with AI tools from public news sources.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:07 +0000</lastBuildDate>
     <image><url>https://podcast.thefreightnavigator.com/cover.jpg</url><title>Freight Navigator Podcast</title><link>https://thefreightnavigator.com</link></image>
     <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
     <itunes:author>DJ Horn, Freight Navigator</itunes:author>
@@ -19,6 +19,22 @@
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <podcast:locked owner="dkh@mail.grokbot.com">no</podcast:locked>
     <podcast:guid>f2dd456a-68e1-5fb6-bfc2-e584769847bc</podcast:guid>
+    <item>
+      <title>Carrier Check Tuesday: Guarding Against Cargo Theft</title>
+      <link>https://podcast.thefreightnavigator.com/#fn-2026-12-22</link>
+      <guid isPermaLink="false">fn-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:07 +0000</pubDate>
+      <description><![CDATA[<p>We break down recent fraud and cargo theft cases, explore what they mean for carrier vetting, and give three concrete steps to spot red flags before freight leaves the dock. End with a call to run free carrier checks and a preview of tomorrow’s Desk Tips Wednesday.</p><p><strong>In this episode:</strong> Carrier Check Tuesday: Cargo theft red flags at pickup: verify the driver, the truck and trailer numbers, and the dispatcher before the freight leaves.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.ccjdigital.com/regulations/article/16582391/usps-contractor-gets-prison-time-for-fraud">USPS contractor gets prison time for fraud</a> (CCJ, 2026-12-21)</li><li><a href="https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting">$110.6 million in cargo thefts and what two cases reveal about carrier vetting</a> (FreightWaves, 2026-12-21)</li></ul><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></description>
+      <content:encoded><![CDATA[<p>We break down recent fraud and cargo theft cases, explore what they mean for carrier vetting, and give three concrete steps to spot red flags before freight leaves the dock. End with a call to run free carrier checks and a preview of tomorrow’s Desk Tips Wednesday.</p><p><strong>In this episode:</strong> Carrier Check Tuesday: Cargo theft red flags at pickup: verify the driver, the truck and trailer numbers, and the dispatcher before the freight leaves.</p><p><strong>Sources</strong></p><ul><li><a href="https://www.ccjdigital.com/regulations/article/16582391/usps-contractor-gets-prison-time-for-fraud">USPS contractor gets prison time for fraud</a> (CCJ, 2026-12-21)</li><li><a href="https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting">$110.6 million in cargo thefts and what two cases reveal about carrier vetting</a> (FreightWaves, 2026-12-21)</li></ul><p>Free carrier checks and shipper interest list: <a href="https://thefreightnavigator.com">thefreightnavigator.com</a> | Carrier dispatch: <a href="https://thefreightnavigator.com/dispatch">thefreightnavigator.com/dispatch</a></p><p><em>This episode was written and voiced with AI tools (AI-generated voice) from public industry sources where listed. Tips are general industry best practice, not legal or financial advice.</em></p>]]></content:encoded>
+      <enclosure url="https://podcast.thefreightnavigator.com/audio/fn-2026-12-22.mp3" length="1492270" type="audio/mpeg"/>
+      <itunes:title>Carrier Check Tuesday: Guarding Against Cargo Theft</itunes:title>
+      <itunes:summary>We break down recent fraud and cargo theft cases, explore what they mean for carrier vetting, and give three concrete steps to spot red flags before freight leaves the dock. End with a call to run free carrier checks and a preview of tomorrow’s Desk Tips Wednesday.</itunes:summary>
+      <itunes:duration>0:04:09</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://podcast.thefreightnavigator.com/cover.jpg"/>
+    </item>
     <item>
       <title>Market Monday: Fuel, Rates and Capacity Shifts</title>
       <link>https://podcast.thefreightnavigator.com/#fn-2026-12-21</link>
